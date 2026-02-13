@@ -1,0 +1,21 @@
+date,product,region,units,price,marketing_spend
+2025-01-03,Widget A,North,12,19.99,180
+2025-01-05,Widget B,South,8,24.50,130
+2025-01-08,Widget A,West,15,19.99,210
+2025-01-10,Widget C,East,6,29.00,95
+2025-01-12,Widget B,North,9,24.50,160
+2025-01-15,Widget A,South,11,19.99,170
+2025-01-18,Widget C,West,7,29.00,120
+2025-01-20,Widget B,East,10,24.50,140
+2025-01-23,Widget A,North,14,19.99,200
+2025-01-26,Widget C,South,5,29.00,90
+2025-01-28,Widget B,West,12,24.50,155
+2025-02-02,Widget A,East,13,19.99,190
+2025-02-05,Widget C,North,8,29.00,135
+2025-02-07,Widget B,South,7,24.50,120
+2025-02-10,Widget A,West,16,19.99,230
+2025-02-12,Widget C,East,9,29.00,150
+2025-02-15,Widget B,North,11,24.50,175
+2025-02-18,Widget A,South,10,19.99,165
+2025-02-20,Widget C,West,6,29.00,110
+2025-02-24,Widget B,East,9,24.50,145

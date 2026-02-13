@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Leveraged Python: Data Analysis Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Space+Grotesk:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  </head>
+  <body>
+    <div class="bg" aria-hidden="true">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="grid"></div>
+    </div>
+
+    <main class="page">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Python Data Analysis Portfolio</p>
+          <h1>Leveraged Python</h1>
+          <p class="lead">
+            A compact, story-driven dashboard that turns raw sales data into
+            regional insight, product performance, and signal strength.
+          </p>
+          <div class="hero-meta">
+            <div>
+              <span class="meta-label">Dataset</span>
+              <span class="meta-value">Sample Sales</span>
+            </div>
+            <div>
+              <span class="meta-label">Last Run</span>
+              <span class="meta-value" id="last-run">Loading</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h2>Executive Snapshot</h2>
+          <div class="kpi-grid">
+            <div class="kpi">
+              <span class="kpi-label">Total Revenue</span>
+              <span class="kpi-value" id="kpi-revenue">--</span>
+            </div>
+            <div class="kpi">
+              <span class="kpi-label">Total Units</span>
+              <span class="kpi-value" id="kpi-units">--</span>
+            </div>
+            <div class="kpi">
+              <span class="kpi-label">Top Region</span>
+              <span class="kpi-value" id="kpi-region">--</span>
+            </div>
+            <div class="kpi">
+              <span class="kpi-label">Top Product</span>
+              <span class="kpi-value" id="kpi-product">--</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <h2>Revenue by Region</h2>
+            <p>Where performance concentrates and how it stacks up.</p>
+          </div>
+          <div class="controls">
+            <label class="control">
+              <span>Region</span>
+              <select id="region-filter">
+                <option value="all">All regions</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div class="panel">
+          <canvas id="region-chart" height="120"></canvas>
+        </div>
+      </section>
+
+      <section class="section split">
+        <div class="panel">
+          <div class="section-head">
+            <h2>Regional Summary</h2>
+            <p>Ranked by revenue and total units sold.</p>
+          </div>
+          <div class="table" id="region-table"></div>
+        </div>
+        <div class="panel">
+          <div class="section-head">
+            <h2>Product Summary</h2>
+            <p>Top-performing products and their contribution.</p>
+          </div>
+          <div class="table" id="product-table"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Signal Check</h2>
+          <p>Correlation view across units, price, marketing, and revenue.</p>
+        </div>
+        <div class="panel">
+          <div class="table" id="corr-table"></div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>Built with pandas, seaborn, and a touch of craft.</span>
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
